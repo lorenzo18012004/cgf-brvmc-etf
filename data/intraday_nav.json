@@ -46,6 +46,323 @@
         "SIVC": 1385.0
       },
       "ticker_contributions": {}
+    },
+    {
+      "time": "11:58",
+      "nav_indice": 14798.0241,
+      "brvm30_official": 236.66,
+      "brvm30_star": 14865.7037,
+      "vl_par_part": 78299.0,
+      "vl_live_fcfa": 78299.0,
+      "perf_since_launch": -21.7006,
+      "change_1d_pct": 1.297,
+      "change_day_pct": -0.0025,
+      "aum_mfcfa": 3915.0,
+      "n_prices": 30,
+      "prices_by_ticker": {
+        "SNTS": 4100.0,
+        "ORAC": 19000.0,
+        "SGBC": 37345.0,
+        "ETIT": 50.0,
+        "SIBC": 7495.0,
+        "CBIBF": 31600.0,
+        "ECOC": 13700.0,
+        "NSBC": 16500.0,
+        "BOAC": 11485.0,
+        "BICB": 7750.0,
+        "STBC": 20200.0,
+        "BOAB": 8270.0,
+        "BOABF": 7600.0,
+        "CFAC": 1180.0,
+        "CIEC": 4495.0,
+        "BOAS": 8050.0,
+        "ORGT": 2480.0,
+        "SPHC": 7650.0,
+        "TTLC": 2900.0,
+        "SOGC": 7230.0,
+        "BOAM": 5620.0,
+        "SDSC": 2500.0,
+        "BOAN": 4250.0,
+        "SCRC": 1400.0,
+        "SAFC": 3650.0,
+        "UNXC": 1840.0,
+        "STAC": 2300.0,
+        "SEMC": 1495.0,
+        "NEIC": 1700.0,
+        "SIVC": 1385.0
+      },
+      "ticker_contributions": {
+        "SNTS": {
+          "w_pct": 3.26,
+          "w_brvm30_pct": 19.94,
+          "prix_prev": 4100.0,
+          "prix_now": 4100.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": -0.0
+        },
+        "ORAC": {
+          "w_pct": 23.57,
+          "w_brvm30_pct": 16.23,
+          "prix_prev": 19000.0,
+          "prix_now": 19000.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "SGBC": {
+          "w_pct": 9.5,
+          "w_brvm30_pct": 7.61,
+          "prix_prev": 37345.0,
+          "prix_now": 37345.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "ETIT": {
+          "w_pct": 7.33,
+          "w_brvm30_pct": 7.45,
+          "prix_prev": 50.0,
+          "prix_now": 50.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": -0.0
+        },
+        "SIBC": {
+          "w_pct": 6.08,
+          "w_brvm30_pct": 5.95,
+          "prix_prev": 7495.0,
+          "prix_now": 7495.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "CBIBF": {
+          "w_pct": 7.9,
+          "w_brvm30_pct": 5.76,
+          "prix_prev": 31600.0,
+          "prix_now": 31600.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "ECOC": {
+          "w_pct": 6.31,
+          "w_brvm30_pct": 5.75,
+          "prix_prev": 13700.0,
+          "prix_now": 13700.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "NSBC": {
+          "w_pct": 3.32,
+          "w_brvm30_pct": 3.68,
+          "prix_prev": 16500.0,
+          "prix_now": 16500.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": -0.0
+        },
+        "BOAC": {
+          "w_pct": 3.77,
+          "w_brvm30_pct": 2.88,
+          "prix_prev": 11485.0,
+          "prix_now": 11485.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "BICB": {
+          "w_pct": 3.63,
+          "w_brvm30_pct": 2.86,
+          "prix_prev": 7750.0,
+          "prix_now": 7750.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "STBC": {
+          "w_pct": 3.0,
+          "w_brvm30_pct": 2.66,
+          "prix_prev": 20200.0,
+          "prix_now": 20200.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "BOAB": {
+          "w_pct": 2.75,
+          "w_brvm30_pct": 2.27,
+          "prix_prev": 8270.0,
+          "prix_now": 8270.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "BOABF": {
+          "w_pct": 2.77,
+          "w_brvm30_pct": 2.01,
+          "prix_prev": 7600.0,
+          "prix_now": 7600.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "CFAC": {
+          "w_pct": 1.71,
+          "w_brvm30_pct": 1.88,
+          "prix_prev": 1180.0,
+          "prix_now": 1180.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": -0.0
+        },
+        "CIEC": {
+          "w_pct": 2.13,
+          "w_brvm30_pct": 1.87,
+          "prix_prev": 4495.0,
+          "prix_now": 4495.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "BOAS": {
+          "w_pct": 2.29,
+          "w_brvm30_pct": 1.84,
+          "prix_prev": 8050.0,
+          "prix_now": 8050.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "ORGT": {
+          "w_pct": 1.42,
+          "w_brvm30_pct": 1.32,
+          "prix_prev": 2480.0,
+          "prix_now": 2480.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "SPHC": {
+          "w_pct": 1.64,
+          "w_brvm30_pct": 1.23,
+          "prix_prev": 7650.0,
+          "prix_now": 7650.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "TTLC": {
+          "w_pct": 1.53,
+          "w_brvm30_pct": 1.21,
+          "prix_prev": 2900.0,
+          "prix_now": 2900.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "SOGC": {
+          "w_pct": 1.29,
+          "w_brvm30_pct": 1.15,
+          "prix_prev": 7230.0,
+          "prix_now": 7230.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "BOAM": {
+          "w_pct": 1.23,
+          "w_brvm30_pct": 1.0,
+          "prix_prev": 5620.0,
+          "prix_now": 5620.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "SDSC": {
+          "w_pct": 1.16,
+          "w_brvm30_pct": 0.94,
+          "prix_prev": 2500.0,
+          "prix_now": 2500.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "BOAN": {
+          "w_pct": 0.78,
+          "w_brvm30_pct": 0.71,
+          "prix_prev": 4250.0,
+          "prix_now": 4250.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "SCRC": {
+          "w_pct": 0.22,
+          "w_brvm30_pct": 0.48,
+          "prix_prev": 1400.0,
+          "prix_now": 1400.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": -0.0
+        },
+        "SAFC": {
+          "w_pct": 0.24,
+          "w_brvm30_pct": 0.28,
+          "prix_prev": 3650.0,
+          "prix_now": 3650.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": -0.0
+        },
+        "UNXC": {
+          "w_pct": 0.31,
+          "w_brvm30_pct": 0.25,
+          "prix_prev": 1840.0,
+          "prix_now": 1840.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "STAC": {
+          "w_pct": 0.26,
+          "w_brvm30_pct": 0.25,
+          "prix_prev": 2300.0,
+          "prix_now": 2300.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "SEMC": {
+          "w_pct": 0.31,
+          "w_brvm30_pct": 0.23,
+          "prix_prev": 1495.0,
+          "prix_now": 1495.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "NEIC": {
+          "w_pct": 0.18,
+          "w_brvm30_pct": 0.19,
+          "prix_prev": 1700.0,
+          "prix_now": 1700.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": -0.0
+        },
+        "SIVC": {
+          "w_pct": 0.09,
+          "w_brvm30_pct": 0.12,
+          "prix_prev": 1385.0,
+          "prix_now": 1385.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": -0.0
+        }
+      }
     }
   ],
   "open_nav": 14798.3917
