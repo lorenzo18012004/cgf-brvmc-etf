@@ -385108,5 +385108,20 @@
         }
       }
     }
+  ],
+  "2026-12-03": [
+    {
+      "time": "11:52",
+      "vl": 78301.0,
+      "vl_fcfa": 78301.0,
+      "nav_indice": 14798.3917,
+      "brvm30_official": 236.66,
+      "brvm30_star": 15014.8856,
+      "perf_since_launch": -21.6987,
+      "change_1d_pct": 5.0647,
+      "change_day_pct": 0.0,
+      "aum_mfcfa": 3915.1,
+      "n_prices": 30
+    }
   ]
 }
