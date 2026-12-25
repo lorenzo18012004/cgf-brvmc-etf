@@ -1,6 +1,6 @@
 {
   "etf_name": "CGF BRVMC ETF",
-  "calc_date": "2026-12-24",
+  "calc_date": "2026-12-25",
   "calc_timestamp": "2026-06-16 09:09",
   "data_age_cal_days": null,
   "data_age_biz_days": null,
@@ -9,15 +9,15 @@
   "n_basket": 30,
   "launch_date": null,
   "launched": true,
-  "nav_indice": 14466.9261,
+  "nav_indice": 14466.5661,
   "par_fcfa": 100000,
-  "vl_par_part_fcfa": 76547.0,
+  "vl_par_part_fcfa": 76546.0,
   "n_parts": 50000,
-  "aum_mfcfa": 3827.4,
+  "aum_mfcfa": 3827.3,
   "perf_ytd": null,
   "perf_3m": null,
   "perf_1y": null,
-  "perf_since_launch": -23.4525,
+  "perf_since_launch": -23.4544,
   "perf_backtest_total": 136.76,
   "vol_ann_pct": 8.63,
   "max_drawdown_pct": -5.94,
@@ -4430,9 +4430,13 @@
     [
       "2026-12-24",
       76547.0
+    ],
+    [
+      "2026-12-25",
+      76546.0
     ]
   ],
-  "change_day_pct": -0.8587,
+  "change_day_pct": -0.0001,
   "source": "cloud_fallback_sika",
   "n_live_prices": 30,
   "cash_buffer_pct": 1.0
